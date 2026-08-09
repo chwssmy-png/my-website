@@ -3,13 +3,450 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Website</title>
+
+    <title>پنل من</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Tahoma, Arial, sans-serif;
+            background: #0b1120;
+            color: #ffffff;
+        }
+
+        header {
+            background: #111827;
+            border-bottom: 1px solid #263244;
+            padding: 18px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+            color: #38bdf8;
+        }
+
+        nav {
+            display: flex;
+            gap: 20px;
+        }
+
+        nav a {
+            color: #cbd5e1;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+            background: linear-gradient(180deg, #111827, #0b1120);
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 18px;
+        }
+
+        .hero h1 span {
+            color: #38bdf8;
+        }
+
+        .hero p {
+            color: #94a3b8;
+            font-size: 17px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            border: none;
+            background: #38bdf8;
+            color: #082f49;
+            padding: 13px 25px;
+            border-radius: 10px;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        .btn:hover {
+            opacity: 0.85;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 50px auto;
+        }
+
+        .title {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 28px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #111827;
+            border: 1px solid #263244;
+            border-radius: 16px;
+            padding: 25px;
+            text-align: center;
+        }
+
+        .card .icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #94a3b8;
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+
+        .price {
+            font-size: 23px;
+            color: #38bdf8;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        .panel {
+            background: #111827;
+            border: 1px solid #263244;
+            border-radius: 18px;
+            padding: 30px;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .stat {
+            background: #1e293b;
+            padding: 22px;
+            border-radius: 12px;
+        }
+
+        .stat p {
+            color: #94a3b8;
+        }
+
+        .stat strong {
+            display: block;
+            font-size: 25px;
+            color: #38bdf8;
+            margin-top: 10px;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .feature {
+            background: #111827;
+            border: 1px solid #263244;
+            padding: 20px;
+            border-radius: 14px;
+        }
+
+        .feature h3 {
+            margin-bottom: 10px;
+        }
+
+        .feature p {
+            color: #94a3b8;
+            line-height: 1.7;
+        }
+
+        footer {
+            margin-top: 70px;
+            padding: 30px;
+            text-align: center;
+            color: #64748b;
+            border-top: 1px solid #1e293b;
+        }
+
+        @media (max-width: 600px) {
+
+            header {
+                padding: 15px;
+            }
+
+            nav {
+                gap: 10px;
+                font-size: 12px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .hero {
+                padding: 60px 15px;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-    <h1>سلام 👋</h1>
-    <p>این اولین سایت منه.</p>
+<header>
+
+    <div class="logo">
+        MY PANEL
+    </div>
+
+    <nav>
+        <a href="#home">خانه</a>
+        <a href="#shop">فروشگاه</a>
+        <a href="#panel">پنل</a>
+        <a href="#support">پشتیبانی</a>
+    </nav>
+
+</header>
+
+
+<section class="hero" id="home">
+
+    <h1>
+        به <span>سایت من</span> خوش آمدید 👋
+    </h1>
+
+    <p>
+        یک پنل مدرن و حرفه‌ای برای مدیریت حساب و سفارش‌ها
+    </p>
+
+    <button class="btn" onclick="goToPanel()">
+        ورود به پنل
+    </button>
+
+</section>
+
+
+<section class="container" id="shop">
+
+    <h2 class="title">
+        🛍️ فروشگاه
+    </h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <div class="icon">📦</div>
+
+            <h3>
+                محصول معمولی
+            </h3>
+
+            <p>
+                مناسب برای استفاده معمولی
+            </p>
+
+            <div class="price">
+                ۵۰,۰۰۰ تومان
+            </div>
+
+            <button class="btn" onclick="buy('محصول معمولی')">
+                خرید
+            </button>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="icon">⭐</div>
+
+            <h3>
+                محصول ویژه
+            </h3>
+
+            <p>
+                امکانات بیشتر و کیفیت بهتر
+            </p>
+
+            <div class="price">
+                ۱۰۰,۰۰۰ تومان
+            </div>
+
+            <button class="btn" onclick="buy('محصول ویژه')">
+                خرید
+            </button>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="icon">👑</div>
+
+            <h3>
+                محصول VIP
+            </h3>
+
+            <p>
+                بهترین گزینه برای کاربران حرفه‌ای
+            </p>
+
+            <div class="price">
+                ۲۰۰,۰۰۰ تومان
+            </div>
+
+            <button class="btn" onclick="buy('محصول VIP')">
+                خرید
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="container" id="panel">
+
+    <h2 class="title">
+        👤 پنل کاربری
+    </h2>
+
+    <div class="panel">
+
+        <h2>
+            سلام 👋
+        </h2>
+
+        <p style="color:#94a3b8; margin-top:10px;">
+            به پنل کاربری خودت خوش آمدی.
+        </p>
+
+        <div class="stats">
+
+            <div class="stat">
+                <p>💰 موجودی کیف پول</p>
+                <strong>۲۵۰,۰۰۰ تومان</strong>
+            </div>
+
+            <div class="stat">
+                <p>📦 سفارش‌ها</p>
+                <strong>۳</strong>
+            </div>
+
+            <div class="stat">
+                <p>🎁 امتیاز</p>
+                <strong>۱۲۰</strong>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="container">
+
+    <h2 class="title">
+        امکانات سایت
+    </h2>
+
+    <div class="features">
+
+        <div class="feature">
+            <h3>🔐 حساب کاربری</h3>
+            <p>
+                سیستم ورود و ثبت‌نام کاربران
+            </p>
+        </div>
+
+        <div class="feature">
+            <h3>💰 کیف پول</h3>
+            <p>
+                مدیریت موجودی و تراکنش‌ها
+            </p>
+        </div>
+
+        <div class="feature">
+            <h3>📦 سفارش‌ها</h3>
+            <p>
+                مشاهده و مدیریت سفارش‌های کاربر
+            </p>
+        </div>
+
+        <div class="feature" id="support">
+            <h3>🎧 پشتیبانی</h3>
+            <p>
+                ارتباط با پشتیبانی سایت
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<footer>
+
+    © 2026 MY PANEL
+    <br><br>
+    تمامی حقوق محفوظ است.
+
+</footer>
+
+
+<script>
+
+    function buy(product) {
+
+        alert(
+            "شما «" + product + "» را انتخاب کردید."
+        );
+
+    }
+
+
+    function goToPanel() {
+
+        document
+            .getElementById("panel")
+            .scrollIntoView({
+                behavior: "smooth"
+            });
+
+    }
+
+</script>
 
 </body>
 </html>
